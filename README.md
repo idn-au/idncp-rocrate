@@ -1,6 +1,6 @@
 # IDN CP to RO Create
 
-Software that converts IDN CP metadata to/from RO Crates metadata.
+Software that converts IDN CP metadata to/from RO Crates metadata based on spreddsheet or metadata files input
 
 #### Modules
 
@@ -13,6 +13,7 @@ Software that converts IDN CP metadata to/from RO Crates metadata.
 
 ## Use
 
+### 
 #### validation
 
 Within Python, use `validate.py`, the package [roc-validator](https://pypi.org/project/roc-validator/) is called. 
@@ -23,8 +24,6 @@ The command line equivalent is:
 uv run rocrate-validator validate tests/data/crate-valid-01 {PATH-TO-CRATE}
 ```
 
-
-
 ## Licensing & Rights
 
 The creators and maintainers of this software wish for it to be available for use as widely as possible. The software is thus licensed using the very permissive https://opensource.org/licenses/BSD-3-Clause[BSD 3-Clause] software license, a copy of the deed of which is in the file LICENSE.
@@ -32,7 +31,6 @@ The creators and maintainers of this software wish for it to be available for us
 This software is copyright as follows:
 
 (c) Indigenous Data Network, 2026
-
 
 ## Contact
 
