@@ -43,7 +43,7 @@ _Data Architect_
 
 #### For ongoing tool management:
 
-**Jamie Feiss** +
+**Jamie Feiss**  
 _Data Infrastructure Developer_  
 [Indigenous Studies Unit](https://mspgh.unimelb.edu.au/centres-institutes/onemda/research-group/indigenous-studies-unit)  
 University of Melbourne  
